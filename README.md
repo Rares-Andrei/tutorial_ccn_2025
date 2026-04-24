@@ -3,7 +3,7 @@
 
 This repository contains the notebook presented during the *Cognitive Computational Neuroscience (CCN) 2025* tutorial session held in Amsterdam, The Netherlands. The notebook is designed to be opened and run in Google Colab via the link provided at the top of the notebook.
 
-You can access the tutorial page here:  
+You can access the tutorial page here, including links to video recordings of each part:  
 https://2025.ccneuro.org/k-and-t-digital-brain-models/
 
 ## Authors
